@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Học từ vựng tiếng Anh</title>
+<title>Từ vựng đề thi thử THPT 2027 - Chuyên Sơn Tây</title>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f8f9;--card:#fff;--ink:#14213d;--mute:#5b6b7f;--line:#d6e0e6;--acc:#0f8b8d;--acc-ink:#fff;--ok:#1b8a5a;--okbg:#dff3e8;--bad:#c93b4f;--badbg:#fbe3e6;--hi:#ffe08a;
@@ -56,34 +56,133 @@ input[type=text]{flex:1;padding:10px 12px;border:1px solid var(--line);border-ra
 </head>
 <body>
 <main>
-  <h1>Học từ vựng tiếng Anh</h1>
-  <p class="sub">Học từ, nghĩa, từ đồng nghĩa rồi làm bài tập để nhớ lâu hơn.</p>
+  <h1>Từ vựng đề thi thử THPT 2027</h1>
+  <p class="sub">Từ vựng cô chú thích trong đề THPT Chuyên Sơn Tây (lần 1). Học từ, nghĩa, synonyms rồi làm bài tập.</p>
   <nav id="nav" aria-label="Chế độ học"></nav>
   <section id="view" aria-live="polite"></section>
 </main>
 <script>
-const W=[
-{w:"abundant",p:"adj",m:"dồi dào, phong phú",s:["plentiful","ample"],e:"The region has abundant water."},
-{w:"reluctant",p:"adj",m:"miễn cưỡng, không sẵn lòng",s:["unwilling","hesitant"],e:"She was reluctant to speak in public."},
-{w:"diligent",p:"adj",m:"siêng năng, chăm chỉ",s:["hardworking","industrious"],e:"A diligent student reviews every day."},
-{w:"ambiguous",p:"adj",m:"mơ hồ, nhiều nghĩa",s:["unclear","vague"],e:"The answer was ambiguous."},
-{w:"enhance",p:"v",m:"nâng cao, cải thiện",s:["improve","boost"],e:"Good lighting can enhance any room."},
-{w:"mitigate",p:"v",m:"làm giảm nhẹ",s:["reduce","alleviate"],e:"Trees help mitigate heat in cities."},
-{w:"obtain",p:"v",m:"đạt được, thu được",s:["acquire","get"],e:"You must obtain a permit first."},
-{w:"conceal",p:"v",m:"che giấu",s:["hide","cover"],e:"He tried to conceal his surprise."},
-{w:"trivial",p:"adj",m:"tầm thường, không quan trọng",s:["minor","unimportant"],e:"Do not worry about trivial details."},
-{w:"vital",p:"adj",m:"thiết yếu, sống còn",s:["essential","crucial"],e:"Sleep is vital for memory."},
-{w:"scarce",p:"adj",m:"khan hiếm",s:["rare","limited"],e:"Fresh water is scarce in the desert."},
-{w:"inevitable",p:"adj",m:"không thể tránh khỏi",s:["unavoidable","certain"],e:"Change is inevitable."},
-{w:"endure",p:"v",m:"chịu đựng",s:["tolerate","withstand"],e:"They endure long winters."},
-{w:"genuine",p:"adj",m:"chân thật, đích thực",s:["authentic","sincere"],e:"She gave a genuine smile."},
-{w:"swift",p:"adj",m:"nhanh chóng",s:["quick","rapid"],e:"The swift response saved time."},
-{w:"hinder",p:"v",m:"cản trở",s:["obstruct","impede"],e:"Noise can hinder concentration."}
-];
+const RAW=`customs|n|phong tục, hải quan|traditions,practices|Every region has its own customs.
+costume|n|trang phục|outfit,attire|She wore a traditional costume.
+customer|n|khách hàng|client,buyer|The customer asked for a refund.
+personalised|adj|cá nhân hoá|customised,tailored|She got personalised advice.
+come up with|phr v|nghĩ ra ý tưởng mới|think of,devise|He tried to come up with a new idea.
+brush up on|phr v|cải thiện kiến thức đã học nhưng quên|improve,refresh|I need to brush up on my grammar.
+put up with|phr v|chịu đựng|tolerate,endure|I cannot put up with the noise.
+kick off|phr v|bắt đầu, khởi động|start,begin|The festival will kick off at noon.
+adventure|n|cuộc phiêu lưu, thám hiểm|expedition,quest|The trip was a great adventure.
+adventurous|adj|ưa mạo hiểm|daring,bold|She is an adventurous traveller.
+consume|v|tiêu thụ, hấp thụ|use up,absorb|Cars consume a lot of fuel.
+via|prep|qua, bằng cách|through,by way of|We talked via video call.
+shape|v|định hình|form,mould|Experience can shape our views.
+perspective|n|góc nhìn, quan điểm|viewpoint,opinion|Travel changes your perspective.
+appreciate|v|trân trọng|value,cherish|I appreciate your help.
+promote|v|thúc đẩy, quảng bá|encourage,advertise|Schools promote healthy habits.
+border|n|biên giới|frontier,boundary|They crossed the border at night.
+exchange|n|sự trao đổi|swap,interchange|The students joined a cultural exchange.
+regulation|n|quy định|rule,law|New regulations were introduced.
+favor|v|ưu tiên|prefer,support|The system tends to favor big companies.
+loss|n|sự mất mát|decline,deprivation|The loss of data upset him.
+uniqueness|n|sự độc đáo|distinctiveness,individuality|The uniqueness of the dish attracts tourists.
+celebrate|v|tổ chức, ca ngợi, tôn vinh|honour,commemorate|We celebrate the New Year together.
+foreign|adj|nước ngoài|overseas,alien|She speaks a foreign language.
+weaken|v|làm suy yếu|undermine,reduce|Stress can weaken the body.
+result in|phr v|dẫn tới kết quả là|lead to,cause|Careless driving can result in accidents.
+district|n|huyện, quận|area,region|He lives in a quiet district.
+transformation|n|sự biến đổi|change,conversion|The city underwent a transformation.
+replace|v|thay thế|substitute,swap|Robots may replace some workers.
+workload|n|khối lượng công việc|duties,assignments|Her workload increased this month.
+overwhelming|adj|choáng ngợp|overpowering,crushing|The noise was overwhelming.
+handle|v|xử lí|manage,deal with|She can handle pressure well.
+adapt|v|thích nghi|adjust,acclimatise|Animals adapt to cold climates.
+eventually|adv|cuối cùng|finally,ultimately|Eventually, he passed the test.
+internship|n|kì thực tập|placement,traineeship|She did an internship at a bank.
+company|n|công ty|enterprise,corporation|The company hired ten new staff.
+persistent|adj|dai dẳng, kéo dài|continuous,lasting|A persistent cough worried her.
+harmful|adj|có hại|damaging,dangerous|Smoking is harmful to health.
+damage|n|tổn thất, sự phá hoại|harm,injury|The storm caused serious damage.
+insomnia|n|chứng mất ngủ|sleeplessness,wakefulness|Stress often causes insomnia.
+tension|n|sự căng thẳng|strain,pressure|There was tension in the room.
+unresolved|adj|chưa được giải quyết|unsettled,pending|The problem remains unresolved.
+approach|n|phương pháp, cách tiếp cận|method,technique|We need a new approach.
+manage|v|quản lí, xoay xở|handle,cope with|She can manage a large team.
+claim|v|tuyên bố|assert,state|He will claim to be innocent.
+manipulative|adj|thao túng|controlling,deceptive|His manipulative behaviour upset us.
+emotion|n|cảm xúc|feeling,sentiment|She could not hide her emotion.
+evolution|n|sự tiến hoá|development,progress|The evolution of species takes time.
+trigger|v|gây ra, châm ngòi|spark,provoke|Dust can trigger allergies.
+algorithm|n|thuật toán|formula,procedure|The algorithm sorts the posts.
+spread|v|lan toả, lan truyền|circulate,disperse|Rumours spread fast online.
+maximize|v|tối đa hoá|increase,boost|Companies try to maximize profit.
+engagement|n|sự tham gia|involvement,participation|User engagement is rising.
+differentiate|v|phân biệt|distinguish,tell apart|It is hard to differentiate the two colours.
+impact|n|tác động|influence,effect|Media has a big impact on youth.
+consequence|n|hậu quả|result,outcome|Every action has a consequence.
+decline|n|sự suy giảm|drop,fall|There was a decline in sales.
+platform|n|nền tảng|network,site|The platform has millions of users.
+effort|n|nỗ lực|attempt,endeavour|Her effort paid off.
+eliminate|v|xoá bỏ hoàn toàn|remove,eradicate|We must eliminate waste.
+exposure|n|sự tiếp xúc|contact,disclosure|Exposure to sunlight is healthy.
+perception|n|quan niệm, nhận thức|view,impression|Public perception is changing.
+concept|n|khái niệm|idea,notion|It is a hard concept to explain.
+transition|n|sự dịch chuyển, chuyển đổi|shift,change|The transition was smooth.
+accelerate|v|đẩy nhanh|speed up,hasten|They want to accelerate growth.
+safeguard|v|bảo vệ|protect,defend|Laws safeguard our rights.
+emission|n|khí thải|discharge,release|Cars cause harmful emission levels.
+sector|n|ngành, lĩnh vực|field,industry|He works in the energy sector.
+strategy|n|chiến lược|plan,tactic|We need a clear strategy.
+volatility|n|sự biến động thất thường|instability,fluctuation|Market volatility worried investors.
+imperative|n|yêu cầu cấp bách, mệnh lệnh|necessity,requirement|Saving water is an imperative.
+region|n|khu vực, vùng miền|area,zone|This region is very dry.
+fluctuation|n|sự dao động|variation,change|Prices show daily fluctuation.
+urgent|adj|cấp bách|pressing,critical|It is an urgent matter.
+autonomy|n|sự tự chủ, tự trị|independence,self-rule|Regions want more autonomy.
+inevitable|adj|tất yếu, không thể tránh khỏi|unavoidable,inescapable|Delay was inevitable.
+resilience|n|sự kiên cường, bền bỉ|toughness,strength|She showed great resilience.
+reliance|n|sự phụ thuộc|dependence,dependency|Reliance on oil is risky.
+temporary|adj|tạm thời|short-term,brief|This is a temporary job.
+optional|adj|tuỳ chọn, không bắt buộc|voluntary,elective|The class is optional.
+compulsory|adj|bắt buộc|mandatory,obligatory|Uniform is compulsory here.
+assistance|n|sự hỗ trợ, giúp đỡ|help,aid|She offered her assistance.
+phase out|phr v|loại bỏ dần|withdraw,discontinue|They will phase out old buses.
+simultaneously|adv|đồng thời|at once,concurrently|Two events happened simultaneously.
+foster|v|thúc đẩy, nuôi dưỡng|encourage,nurture|Good schools foster creativity.
+enhance|v|nâng cao|improve,boost|Good lighting can enhance any room.
+commitment|n|cam kết|pledge,dedication|Her commitment is clear to all.
+reflect|v|phản ánh|show,mirror|Results reflect hard work.
+profound|adj|sâu sắc|deep,intense|He had a profound effect on us.
+domestic|adj|nội địa, trong nước|national,home|Domestic flights are cheaper.
+initiative|n|sáng kiến|scheme,plan|A new initiative began last year.
+measure|n|giải pháp, biện pháp|step,action|Safety measures were taken.
+address|v|giải quyết|tackle,deal with|We must address the problem.
+shortage|n|sự thiếu hụt|lack,scarcity|There is a water shortage.
+experimental|adj|mang tính thí nghiệm|trial,pilot|It is an experimental method.
+breakthrough|n|bước đột phá|advance,discovery|It was a medical breakthrough.
+drastic|adj|triệt để, nghiêm ngặt|extreme,radical|Drastic action is needed.
+immediate|adj|ngay lập tức|instant,prompt|Immediate help arrived.
+eligible|adj|đủ điều kiện, tư cách|qualified,entitled|She is eligible for the prize.
+contentious|adj|gây tranh cãi|controversial,disputed|It was a contentious decision.
+controversial|adj|gây tranh cãi|contentious,debatable|A controversial post spread widely.
+suppress|v|kìm nén|restrain,hold back|He tried to suppress a laugh.
+evoke|v|khơi dậy|arouse,summon|Music can evoke memories.
+stimulate|v|kích thích|encourage,spark|Games stimulate the brain.
+assess|v|đánh giá|evaluate,judge|Teachers assess students weekly.
+academic|adj|mang tính học thuật|scholarly,educational|Academic results matter.
+informative|adj|giàu thông tin|instructive,useful|The talk was informative.
+diminish|v|giảm bớt, thu nhỏ|reduce,lessen|Noise will diminish soon.
+necessitate|v|đòi hỏi, yêu cầu|require,demand|The plan will necessitate more funds.
+instability|n|sự bất ổn định|unrest,insecurity|Political instability scares investors.
+conflict|n|mâu thuẫn, xung đột|dispute,clash|The conflict lasted years.
+long-term|adj|lâu dài|lasting,extended|We need a long-term plan.
+aspiration|n|khát vọng|ambition,desire|Her aspiration is to be a doctor.
+establish|v|thành lập|set up,found|They plan to establish a school.
+agreement|n|hiệp ước, thoả thuận|deal,treaty|They signed an agreement.`;
+const W=RAW.split("\n").map(l=>{const[a,b,c,d,f]=l.split("|");return{w:a,p:b,m:c,s:d.split(","),e:f}});
+
 const MODES=[["learn","Từ vựng"],["mean","Chọn nghĩa"],["syn","Đồng nghĩa"],["fill","Điền từ"]];
 let mode="learn",known={},filter="",quiz=null;
-try{known=JSON.parse(localStorage.getItem("vocab-known")||"{}")}catch(e){known={}}
-const save=()=>{try{localStorage.setItem("vocab-known",JSON.stringify(known))}catch(e){}};
+try{known=JSON.parse(localStorage.getItem("vocab-so-known")||"{}")}catch(e){known={}}
+const save=()=>{try{localStorage.setItem("vocab-so-known",JSON.stringify(known))}catch(e){}};
 const $=id=>document.getElementById(id);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const pick=(a,n)=>shuffle(a).slice(0,n);
