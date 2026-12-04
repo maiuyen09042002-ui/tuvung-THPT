@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Học từ vựng tiếng Anh</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f8f9;--card:#fff;--ink:#14213d;--mute:#5b6b7f;--line:#d6e0e6;--acc:#0f8b8d;--acc-ink:#fff;--ok:#1b8a5a;--okbg:#dff3e8;--bad:#c93b4f;--badbg:#fbe3e6;--hi:#ffe08a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a24;--card:#18273a;--ink:#e8f0f5;--mute:#9fb0c0;--line:#2b3f55;--acc:#3cc4c6;--acc-ink:#08202a;--ok:#5fd39b;--okbg:#17402f;--bad:#ff8a99;--badbg:#472029;--hi:#5a4a14}}
+:root[data-theme="dark"]{--bg:#0f1a24;--card:#18273a;--ink:#e8f0f5;--mute:#9fb0c0;--line:#2b3f55;--acc:#3cc4c6;--acc-ink:#08202a;--ok:#5fd39b;--okbg:#17402f;--bad:#ff8a99;--badbg:#472029;--hi:#5a4a14}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.7rem;line-height:1.2;margin:8px 0 4px}
+.sub{color:var(--mute);margin:0 0 18px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+nav button{flex:1 1 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 12px;border-radius:8px;font:inherit;font-weight:500;cursor:pointer}
+nav button[aria-pressed="true"]{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.tools{display:flex;gap:8px;margin-bottom:14px}
+input[type=text]{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;min-width:0}
+.stat{color:var(--mute);align-self:center;white-space:nowrap;font-size:.9rem}
+.word{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.word.done{border-left:5px solid var(--ok)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.w{font-size:1.3rem;font-weight:700;margin:0}
+.pos{color:var(--mute);font-style:italic;font-size:.9rem;margin-left:6px;font-weight:400}
+.mean{margin:2px 0 6px;font-weight:500}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.chip{background:var(--hi);color:var(--ink);padding:1px 10px;border-radius:99px;font-size:.88rem}
+:root[data-theme="dark"] .chip{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip{color:#fff}}
+.ex{color:var(--mute);margin:4px 0 0;font-size:.95rem}
+.btn{border:1px solid var(--line);background:transparent;color:var(--ink);padding:5px 10px;border-radius:8px;font:inherit;font-size:.85rem;cursor:pointer}
+.btn.pri{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);padding:10px 18px;font-size:1rem;font-weight:500}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 18px}
+.prog{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:16px}
+.prog i{display:block;height:100%;background:var(--acc);transition:width .3s}
+.qt{color:var(--mute);margin:0}
+.qw{font-size:1.6rem;font-weight:700;margin:2px 0 14px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;padding:11px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.fb{margin:14px 0 0;font-weight:500;min-height:1.6em}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.row{display:flex;gap:8px;margin-top:6px}
+.res{text-align:center;padding:28px 18px}
+.big{font-size:3rem;font-weight:700;margin:0;line-height:1.1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Học từ vựng tiếng Anh</h1>
+  <p class="sub">Học từ, nghĩa, từ đồng nghĩa rồi làm bài tập để nhớ lâu hơn.</p>
+  <nav id="nav" aria-label="Chế độ học"></nav>
+  <section id="view" aria-live="polite"></section>
+</main>
+<script>
+const W=[
+{w:"abundant",p:"adj",m:"dồi dào, phong phú",s:["plentiful","ample"],e:"The region has abundant water."},
+{w:"reluctant",p:"adj",m:"miễn cưỡng, không sẵn lòng",s:["unwilling","hesitant"],e:"She was reluctant to speak in public."},
+{w:"diligent",p:"adj",m:"siêng năng, chăm chỉ",s:["hardworking","industrious"],e:"A diligent student reviews every day."},
+{w:"ambiguous",p:"adj",m:"mơ hồ, nhiều nghĩa",s:["unclear","vague"],e:"The answer was ambiguous."},
+{w:"enhance",p:"v",m:"nâng cao, cải thiện",s:["improve","boost"],e:"Good lighting can enhance any room."},
+{w:"mitigate",p:"v",m:"làm giảm nhẹ",s:["reduce","alleviate"],e:"Trees help mitigate heat in cities."},
+{w:"obtain",p:"v",m:"đạt được, thu được",s:["acquire","get"],e:"You must obtain a permit first."},
+{w:"conceal",p:"v",m:"che giấu",s:["hide","cover"],e:"He tried to conceal his surprise."},
+{w:"trivial",p:"adj",m:"tầm thường, không quan trọng",s:["minor","unimportant"],e:"Do not worry about trivial details."},
+{w:"vital",p:"adj",m:"thiết yếu, sống còn",s:["essential","crucial"],e:"Sleep is vital for memory."},
+{w:"scarce",p:"adj",m:"khan hiếm",s:["rare","limited"],e:"Fresh water is scarce in the desert."},
+{w:"inevitable",p:"adj",m:"không thể tránh khỏi",s:["unavoidable","certain"],e:"Change is inevitable."},
+{w:"endure",p:"v",m:"chịu đựng",s:["tolerate","withstand"],e:"They endure long winters."},
+{w:"genuine",p:"adj",m:"chân thật, đích thực",s:["authentic","sincere"],e:"She gave a genuine smile."},
+{w:"swift",p:"adj",m:"nhanh chóng",s:["quick","rapid"],e:"The swift response saved time."},
+{w:"hinder",p:"v",m:"cản trở",s:["obstruct","impede"],e:"Noise can hinder concentration."}
+];
+const MODES=[["learn","Từ vựng"],["mean","Chọn nghĩa"],["syn","Đồng nghĩa"],["fill","Điền từ"]];
+let mode="learn",known={},filter="",quiz=null;
+try{known=JSON.parse(localStorage.getItem("vocab-known")||"{}")}catch(e){known={}}
+const save=()=>{try{localStorage.setItem("vocab-known",JSON.stringify(known))}catch(e){}};
+const $=id=>document.getElementById(id);
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=(a,n)=>shuffle(a).slice(0,n);
+
+function nav(){
+  $("nav").innerHTML=MODES.map(([k,l])=>`<button aria-pressed="${k===mode}" data-m="${k}">${l}</button>`).join("");
+  $("nav").querySelectorAll("button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;quiz=null;nav();render()});
+}
+function render(){mode==="learn"?learn():(quiz?question():start())}
+
+function learn(){
+  const f=filter.toLowerCase();
+  const list=W.filter(x=>!f||x.w.includes(f)||x.m.toLowerCase().includes(f)||x.s.some(s=>s.includes(f)));
+  const n=Object.keys(known).length;
+  $("view").innerHTML=`<div class="tools"><input type="text" id="q" placeholder="Tìm từ, nghĩa hoặc synonym" value="${filter}" aria-label="Tìm kiếm"><span class="stat">${n}/${W.length} đã thuộc</span></div>`+
+  (list.length?list.map(x=>`<article class="word ${known[x.w]?"done":""}"><div class="top"><h2 class="w">${x.w}<span class="pos">${x.p}</span></h2><button class="btn" data-k="${x.w}" aria-pressed="${!!known[x.w]}">${known[x.w]?"Đã thuộc ✓":"Đánh dấu đã thuộc"}</button></div><p class="mean">${x.m}</p><div class="chips" aria-label="Từ đồng nghĩa">${x.s.map(s=>`<span class="chip">${s}</span>`).join("")}</div><p class="ex">${x.e}</p></article>`).join(""):`<p class="sub">Không tìm thấy từ nào. Hãy thử từ khóa khác.</p>`);
+  const q=$("q");q.oninput=e=>{filter=e.target.value;const p=q.selectionStart;learn();const nq=$("q");nq.focus();nq.setSelectionRange(p,p)};
+  document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;known[k]?delete known[k]:known[k]=1;save();learn()});
+}
+
+function start(){
+  const d={mean:"Chọn nghĩa tiếng Việt đúng cho mỗi từ.",syn:"Chọn từ đồng nghĩa với từ được hỏi.",fill:"Gõ từ còn thiếu vào câu. Mỗi câu có gợi ý nghĩa."}[mode];
+  $("view").innerHTML=`<div class="q res"><p class="qw">${MODES.find(m=>m[0]===mode)[1]}</p><p class="sub">${d}<br>Mỗi lượt gồm 8 câu.</p><button class="btn pri" id="go">Bắt đầu</button></div>`;
+  $("go").onclick=()=>{quiz={items:pick(W,8),i:0,score:0,done:false};question()};
+}
+
+function makeOpts(x){
+  if(mode==="mean"){const c=x.m;return{ans:c,opts:shuffle([c,...pick(W.filter(y=>y!==x),3).map(y=>y.m)])}}
+  const c=pick(x.s,1)[0];
+  const pool=W.filter(y=>y!==x).flatMap(y=>y.s).filter(s=>!x.s.includes(s));
+  return{ans:c,opts:shuffle([c,...pick([...new Set(pool)],3)])};
+}
+
+function question(){
+  const t=quiz,x=t.items[t.i];
+  if(t.i>=t.items.length)return result();
+  const bar=`<div class="prog"><i style="width:${t.i/t.items.length*100}%"></i></div><p class="qt">Câu ${t.i+1}/${t.items.length} · Điểm ${t.score}</p>`;
+  if(mode==="fill"){
+    const sent=x.e.replace(new RegExp(x.w,"i"),"_____");
+    $("view").innerHTML=`<div class="q">${bar}<p class="qw" style="font-size:1.25rem">${sent}</p><p class="qt">Gợi ý: ${x.m} (${x.p}), bắt đầu bằng "${x.w[0]}"</p><div class="row"><input type="text" id="a" autocomplete="off" autocapitalize="off" aria-label="Đáp án"><button class="btn pri" id="chk">Kiểm tra</button></div><p class="fb" id="fb"></p></div>`;
+    const a=$("a");a.focus();
+    const check=()=>{
+      if(t.locked)return;
+      t.locked=true;const okk=a.value.trim().toLowerCase()===x.w;
+      if(okk)t.score++;
+      $("fb").className="fb "+(okk?"ok":"bad");
+      $("fb").textContent=okk?"Chính xác!":`Chưa đúng. Đáp án: ${x.w}`;
+      a.disabled=true;$("chk").textContent="Câu tiếp";$("chk").onclick=next;$("chk").focus();
+    };
+    $("chk").onclick=check;a.onkeydown=e=>{if(e.key==="Enter")check()};
+    return;
+  }
+  const o=makeOpts(x);
+  const ask=mode==="mean"?"Nghĩa của từ này là gì?":"Từ nào đồng nghĩa với:";
+  $("view").innerHTML=`<div class="q">${bar}<p class="qt" style="margin-top:12px">${ask}</p><p class="qw">${x.w}</p><div class="opts">${o.opts.map(s=>`<button class="opt">${s}</button>`).join("")}</div><p class="fb" id="fb"></p><div id="nx"></div></div>`;
+  document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    const okk=b.textContent===o.ans;if(okk)t.score++;
+    document.querySelectorAll(".opt").forEach(z=>{z.disabled=true;if(z.textContent===o.ans)z.classList.add("ok")});
+    if(!okk)b.classList.add("bad");
+    $("fb").className="fb "+(okk?"ok":"bad");
+    $("fb").textContent=okk?"Chính xác!":`Chưa đúng. Đáp án: ${o.ans}`;
+    $("nx").innerHTML=`<button class="btn pri" id="n">Câu tiếp</button>`;$("n").onclick=next;$("n").focus();
+  });
+}
+function next(){quiz.i++;quiz.locked=false;question()}
+
+function result(){
+  const t=quiz,pct=Math.round(t.score/t.items.length*100);
+  const msg=pct>=80?"Rất tốt! Bạn nắm khá chắc các từ này.":pct>=50?"Khá ổn. Ôn lại các từ sai rồi thử lại nhé.":"Hãy xem lại phần Từ vựng rồi làm lại.";
+  $("view").innerHTML=`<div class="q res"><p class="big">${t.score}/${t.items.length}</p><p class="sub">${msg}</p><button class="btn pri" id="again">Làm lượt mới</button></div>`;
+  $("again").onclick=()=>{quiz=null;start()};
+}
+nav();render();
+</script>
+</body>
+</html>
