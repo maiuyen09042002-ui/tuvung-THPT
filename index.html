@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Từ vựng đề thi thử THPT 2027 - Chuyên Sơn Tây</title>
+<title>Từ vựng đề thi thử THPT 2027</title>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f8f9;--card:#fff;--ink:#14213d;--mute:#5b6b7f;--line:#d6e0e6;--acc:#0f8b8d;--acc-ink:#fff;--ok:#1b8a5a;--okbg:#dff3e8;--bad:#c93b4f;--badbg:#fbe3e6;--hi:#ffe08a;
@@ -58,129 +58,133 @@ select{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:8px;b
 <body>
 <main>
   <h1>Từ vựng đề thi thử THPT 2027</h1>
-  <p class="sub">Từ vựng cô chú thích trong đề THPT Chuyên Sơn Tây (lần 1). Học từ, nghĩa, synonyms rồi làm bài tập.</p>
-  <div class="tools"><select id="deck" aria-label="Chọn đề"></select></div>
+  <p class="sub">Chọn đề, học từ, nghĩa, synonyms rồi làm bài tập.</p>
+  <div class="tools"><label for="deck" class="stat" style="font-weight:500">Chọn đề:</label><select id="deck"></select></div>
   <nav id="nav" aria-label="Chế độ học"></nav>
   <section id="view" aria-live="polite"></section>
 </main>
 <script>
-const RAW=`# Đề 1 - THPT Chuyên Sơn Tây, Hà Nội (lần 1)
-customs|n|phong tục, hải quan|traditions,practices|Every region has its own customs.
-costume|n|trang phục|outfit,attire|She wore a traditional costume.
-customer|n|khách hàng|client,buyer|The customer asked for a refund.
-personalised|adj|cá nhân hoá|customised,tailored|She got personalised advice.
-come up with|phr v|nghĩ ra ý tưởng mới|think of,devise|He tried to come up with a new idea.
-brush up on|phr v|cải thiện kiến thức đã học nhưng quên|improve,refresh|I need to brush up on my grammar.
-put up with|phr v|chịu đựng|tolerate,endure|I cannot put up with the noise.
-kick off|phr v|bắt đầu, khởi động|start,begin|The festival will kick off at noon.
-adventure|n|cuộc phiêu lưu, thám hiểm|expedition,quest|The trip was a great adventure.
-adventurous|adj|ưa mạo hiểm|daring,bold|She is an adventurous traveller.
-consume|v|tiêu thụ, hấp thụ|use up,absorb|Cars consume a lot of fuel.
-via|prep|qua, bằng cách|through,by way of|We talked via video call.
-shape|v|định hình|form,mould|Experience can shape our views.
-perspective|n|góc nhìn, quan điểm|viewpoint,opinion|Travel changes your perspective.
-appreciate|v|trân trọng|value,cherish|I appreciate your help.
-promote|v|thúc đẩy, quảng bá|encourage,advertise|Schools promote healthy habits.
-border|n|biên giới|frontier,boundary|They crossed the border at night.
-exchange|n|sự trao đổi|swap,interchange|The students joined a cultural exchange.
-regulation|n|quy định|rule,law|New regulations were introduced.
-favor|v|ưu tiên|prefer,support|The system tends to favor big companies.
-loss|n|sự mất mát|decline,deprivation|The loss of data upset him.
-uniqueness|n|sự độc đáo|distinctiveness,individuality|The uniqueness of the dish attracts tourists.
-celebrate|v|tổ chức, ca ngợi, tôn vinh|honour,commemorate|We celebrate the New Year together.
-foreign|adj|nước ngoài|overseas,alien|She speaks a foreign language.
-weaken|v|làm suy yếu|undermine,reduce|Stress can weaken the body.
-result in|phr v|dẫn tới kết quả là|lead to,cause|Careless driving can result in accidents.
-district|n|huyện, quận|area,region|He lives in a quiet district.
-transformation|n|sự biến đổi|change,conversion|The city underwent a transformation.
-replace|v|thay thế|substitute,swap|Robots may replace some workers.
-workload|n|khối lượng công việc|duties,assignments|Her workload increased this month.
-overwhelming|adj|choáng ngợp|overpowering,crushing|The noise was overwhelming.
-handle|v|xử lí|manage,deal with|She can handle pressure well.
-adapt|v|thích nghi|adjust,acclimatise|Animals adapt to cold climates.
-eventually|adv|cuối cùng|finally,ultimately|Eventually, he passed the test.
-internship|n|kì thực tập|placement,traineeship|She did an internship at a bank.
-company|n|công ty|enterprise,corporation|The company hired ten new staff.
-persistent|adj|dai dẳng, kéo dài|continuous,lasting|A persistent cough worried her.
-harmful|adj|có hại|damaging,dangerous|Smoking is harmful to health.
-damage|n|tổn thất, sự phá hoại|harm,injury|The storm caused serious damage.
-insomnia|n|chứng mất ngủ|sleeplessness,wakefulness|Stress often causes insomnia.
-tension|n|sự căng thẳng|strain,pressure|There was tension in the room.
-unresolved|adj|chưa được giải quyết|unsettled,pending|The problem remains unresolved.
-approach|n|phương pháp, cách tiếp cận|method,technique|We need a new approach.
-manage|v|quản lí, xoay xở|handle,cope with|She can manage a large team.
-claim|v|tuyên bố|assert,state|He will claim to be innocent.
-manipulative|adj|thao túng|controlling,deceptive|His manipulative behaviour upset us.
-emotion|n|cảm xúc|feeling,sentiment|She could not hide her emotion.
-evolution|n|sự tiến hoá|development,progress|The evolution of species takes time.
-trigger|v|gây ra, châm ngòi|spark,provoke|Dust can trigger allergies.
-algorithm|n|thuật toán|formula,procedure|The algorithm sorts the posts.
-spread|v|lan toả, lan truyền|circulate,disperse|Rumours spread fast online.
-maximize|v|tối đa hoá|increase,boost|Companies try to maximize profit.
-engagement|n|sự tham gia|involvement,participation|User engagement is rising.
-differentiate|v|phân biệt|distinguish,tell apart|It is hard to differentiate the two colours.
-impact|n|tác động|influence,effect|Media has a big impact on youth.
-consequence|n|hậu quả|result,outcome|Every action has a consequence.
-decline|n|sự suy giảm|drop,fall|There was a decline in sales.
-platform|n|nền tảng|network,site|The platform has millions of users.
-effort|n|nỗ lực|attempt,endeavour|Her effort paid off.
-eliminate|v|xoá bỏ hoàn toàn|remove,eradicate|We must eliminate waste.
-exposure|n|sự tiếp xúc|contact,disclosure|Exposure to sunlight is healthy.
-perception|n|quan niệm, nhận thức|view,impression|Public perception is changing.
-concept|n|khái niệm|idea,notion|It is a hard concept to explain.
-transition|n|sự dịch chuyển, chuyển đổi|shift,change|The transition was smooth.
-accelerate|v|đẩy nhanh|speed up,hasten|They want to accelerate growth.
-safeguard|v|bảo vệ|protect,defend|Laws safeguard our rights.
-emission|n|khí thải|discharge,release|Cars cause harmful emission levels.
-sector|n|ngành, lĩnh vực|field,industry|He works in the energy sector.
-strategy|n|chiến lược|plan,tactic|We need a clear strategy.
-volatility|n|sự biến động thất thường|instability,fluctuation|Market volatility worried investors.
-imperative|n|yêu cầu cấp bách, mệnh lệnh|necessity,requirement|Saving water is an imperative.
-region|n|khu vực, vùng miền|area,zone|This region is very dry.
-fluctuation|n|sự dao động|variation,change|Prices show daily fluctuation.
-urgent|adj|cấp bách|pressing,critical|It is an urgent matter.
-autonomy|n|sự tự chủ, tự trị|independence,self-rule|Regions want more autonomy.
-inevitable|adj|tất yếu, không thể tránh khỏi|unavoidable,inescapable|Delay was inevitable.
-resilience|n|sự kiên cường, bền bỉ|toughness,strength|She showed great resilience.
-reliance|n|sự phụ thuộc|dependence,dependency|Reliance on oil is risky.
-temporary|adj|tạm thời|short-term,brief|This is a temporary job.
-optional|adj|tuỳ chọn, không bắt buộc|voluntary,elective|The class is optional.
-compulsory|adj|bắt buộc|mandatory,obligatory|Uniform is compulsory here.
-assistance|n|sự hỗ trợ, giúp đỡ|help,aid|She offered her assistance.
-phase out|phr v|loại bỏ dần|withdraw,discontinue|They will phase out old buses.
-simultaneously|adv|đồng thời|at once,concurrently|Two events happened simultaneously.
-foster|v|thúc đẩy, nuôi dưỡng|encourage,nurture|Good schools foster creativity.
-enhance|v|nâng cao|improve,boost|Good lighting can enhance any room.
-commitment|n|cam kết|pledge,dedication|Her commitment is clear to all.
-reflect|v|phản ánh|show,mirror|Results reflect hard work.
-profound|adj|sâu sắc|deep,intense|He had a profound effect on us.
-domestic|adj|nội địa, trong nước|national,home|Domestic flights are cheaper.
-initiative|n|sáng kiến|scheme,plan|A new initiative began last year.
-measure|n|giải pháp, biện pháp|step,action|Safety measures were taken.
-address|v|giải quyết|tackle,deal with|We must address the problem.
-shortage|n|sự thiếu hụt|lack,scarcity|There is a water shortage.
-experimental|adj|mang tính thí nghiệm|trial,pilot|It is an experimental method.
-breakthrough|n|bước đột phá|advance,discovery|It was a medical breakthrough.
-drastic|adj|triệt để, nghiêm ngặt|extreme,radical|Drastic action is needed.
-immediate|adj|ngay lập tức|instant,prompt|Immediate help arrived.
-eligible|adj|đủ điều kiện, tư cách|qualified,entitled|She is eligible for the prize.
-contentious|adj|gây tranh cãi|controversial,disputed|It was a contentious decision.
-controversial|adj|gây tranh cãi|contentious,debatable|A controversial post spread widely.
-suppress|v|kìm nén|restrain,hold back|He tried to suppress a laugh.
-evoke|v|khơi dậy|arouse,summon|Music can evoke memories.
-stimulate|v|kích thích|encourage,spark|Games stimulate the brain.
-assess|v|đánh giá|evaluate,judge|Teachers assess students weekly.
-academic|adj|mang tính học thuật|scholarly,educational|Academic results matter.
-informative|adj|giàu thông tin|instructive,useful|The talk was informative.
-diminish|v|giảm bớt, thu nhỏ|reduce,lessen|Noise will diminish soon.
-necessitate|v|đòi hỏi, yêu cầu|require,demand|The plan will necessitate more funds.
-instability|n|sự bất ổn định|unrest,insecurity|Political instability scares investors.
-conflict|n|mâu thuẫn, xung đột|dispute,clash|The conflict lasted years.
-long-term|adj|lâu dài|lasting,extended|We need a long-term plan.
-aspiration|n|khát vọng|ambition,desire|Her aspiration is to be a doctor.
-establish|v|thành lập|set up,found|They plan to establish a school.
-agreement|n|hiệp ước, thoả thuận|deal,treaty|They signed an agreement.`;
-const DECKS=[];RAW.split("\n").forEach(l=>{if(l[0]==="#")DECKS.push({name:l.slice(2),words:[]});else if(l.trim()){const[a,b,c,d,f]=l.split("|");DECKS[DECKS.length-1].words.push({w:a,p:b,m:c,s:d.split(","),e:f})}});
+// ===== DANH SÁCH ĐỀ / TOPIC =====
+// Muốn thêm đề mới: copy 1 khối { name:"...", words:[ ... ] } và dán thêm vào mảng DECKS.
+const DECKS=[
+{name:"Đề 1 - THPT Chuyên Sơn Tây, Hà Nội (lần 1)",words:[
+  {w:"customs",p:"n",m:"phong tục, hải quan",s:["traditions", "practices"],e:"Every region has its own customs."},
+  {w:"costume",p:"n",m:"trang phục",s:["outfit", "attire"],e:"She wore a traditional costume."},
+  {w:"customer",p:"n",m:"khách hàng",s:["client", "buyer"],e:"The customer asked for a refund."},
+  {w:"personalised",p:"adj",m:"cá nhân hoá",s:["customised", "tailored"],e:"She got personalised advice."},
+  {w:"come up with",p:"phr v",m:"nghĩ ra ý tưởng mới",s:["think of", "devise"],e:"He tried to come up with a new idea."},
+  {w:"brush up on",p:"phr v",m:"cải thiện kiến thức đã học nhưng quên",s:["improve", "refresh"],e:"I need to brush up on my grammar."},
+  {w:"put up with",p:"phr v",m:"chịu đựng",s:["tolerate", "endure"],e:"I cannot put up with the noise."},
+  {w:"kick off",p:"phr v",m:"bắt đầu, khởi động",s:["start", "begin"],e:"The festival will kick off at noon."},
+  {w:"adventure",p:"n",m:"cuộc phiêu lưu, thám hiểm",s:["expedition", "quest"],e:"The trip was a great adventure."},
+  {w:"adventurous",p:"adj",m:"ưa mạo hiểm",s:["daring", "bold"],e:"She is an adventurous traveller."},
+  {w:"consume",p:"v",m:"tiêu thụ, hấp thụ",s:["use up", "absorb"],e:"Cars consume a lot of fuel."},
+  {w:"via",p:"prep",m:"qua, bằng cách",s:["through", "by way of"],e:"We talked via video call."},
+  {w:"shape",p:"v",m:"định hình",s:["form", "mould"],e:"Experience can shape our views."},
+  {w:"perspective",p:"n",m:"góc nhìn, quan điểm",s:["viewpoint", "opinion"],e:"Travel changes your perspective."},
+  {w:"appreciate",p:"v",m:"trân trọng",s:["value", "cherish"],e:"I appreciate your help."},
+  {w:"promote",p:"v",m:"thúc đẩy, quảng bá",s:["encourage", "advertise"],e:"Schools promote healthy habits."},
+  {w:"border",p:"n",m:"biên giới",s:["frontier", "boundary"],e:"They crossed the border at night."},
+  {w:"exchange",p:"n",m:"sự trao đổi",s:["swap", "interchange"],e:"The students joined a cultural exchange."},
+  {w:"regulation",p:"n",m:"quy định",s:["rule", "law"],e:"New regulations were introduced."},
+  {w:"favor",p:"v",m:"ưu tiên",s:["prefer", "support"],e:"The system tends to favor big companies."},
+  {w:"loss",p:"n",m:"sự mất mát",s:["decline", "deprivation"],e:"The loss of data upset him."},
+  {w:"uniqueness",p:"n",m:"sự độc đáo",s:["distinctiveness", "individuality"],e:"The uniqueness of the dish attracts tourists."},
+  {w:"celebrate",p:"v",m:"tổ chức, ca ngợi, tôn vinh",s:["honour", "commemorate"],e:"We celebrate the New Year together."},
+  {w:"foreign",p:"adj",m:"nước ngoài",s:["overseas", "alien"],e:"She speaks a foreign language."},
+  {w:"weaken",p:"v",m:"làm suy yếu",s:["undermine", "reduce"],e:"Stress can weaken the body."},
+  {w:"result in",p:"phr v",m:"dẫn tới kết quả là",s:["lead to", "cause"],e:"Careless driving can result in accidents."},
+  {w:"district",p:"n",m:"huyện, quận",s:["area", "region"],e:"He lives in a quiet district."},
+  {w:"transformation",p:"n",m:"sự biến đổi",s:["change", "conversion"],e:"The city underwent a transformation."},
+  {w:"replace",p:"v",m:"thay thế",s:["substitute", "swap"],e:"Robots may replace some workers."},
+  {w:"workload",p:"n",m:"khối lượng công việc",s:["duties", "assignments"],e:"Her workload increased this month."},
+  {w:"overwhelming",p:"adj",m:"choáng ngợp",s:["overpowering", "crushing"],e:"The noise was overwhelming."},
+  {w:"handle",p:"v",m:"xử lí",s:["manage", "deal with"],e:"She can handle pressure well."},
+  {w:"adapt",p:"v",m:"thích nghi",s:["adjust", "acclimatise"],e:"Animals adapt to cold climates."},
+  {w:"eventually",p:"adv",m:"cuối cùng",s:["finally", "ultimately"],e:"Eventually, he passed the test."},
+  {w:"internship",p:"n",m:"kì thực tập",s:["placement", "traineeship"],e:"She did an internship at a bank."},
+  {w:"company",p:"n",m:"công ty",s:["enterprise", "corporation"],e:"The company hired ten new staff."},
+  {w:"persistent",p:"adj",m:"dai dẳng, kéo dài",s:["continuous", "lasting"],e:"A persistent cough worried her."},
+  {w:"harmful",p:"adj",m:"có hại",s:["damaging", "dangerous"],e:"Smoking is harmful to health."},
+  {w:"damage",p:"n",m:"tổn thất, sự phá hoại",s:["harm", "injury"],e:"The storm caused serious damage."},
+  {w:"insomnia",p:"n",m:"chứng mất ngủ",s:["sleeplessness", "wakefulness"],e:"Stress often causes insomnia."},
+  {w:"tension",p:"n",m:"sự căng thẳng",s:["strain", "pressure"],e:"There was tension in the room."},
+  {w:"unresolved",p:"adj",m:"chưa được giải quyết",s:["unsettled", "pending"],e:"The problem remains unresolved."},
+  {w:"approach",p:"n",m:"phương pháp, cách tiếp cận",s:["method", "technique"],e:"We need a new approach."},
+  {w:"manage",p:"v",m:"quản lí, xoay xở",s:["handle", "cope with"],e:"She can manage a large team."},
+  {w:"claim",p:"v",m:"tuyên bố",s:["assert", "state"],e:"He will claim to be innocent."},
+  {w:"manipulative",p:"adj",m:"thao túng",s:["controlling", "deceptive"],e:"His manipulative behaviour upset us."},
+  {w:"emotion",p:"n",m:"cảm xúc",s:["feeling", "sentiment"],e:"She could not hide her emotion."},
+  {w:"evolution",p:"n",m:"sự tiến hoá",s:["development", "progress"],e:"The evolution of species takes time."},
+  {w:"trigger",p:"v",m:"gây ra, châm ngòi",s:["spark", "provoke"],e:"Dust can trigger allergies."},
+  {w:"algorithm",p:"n",m:"thuật toán",s:["formula", "procedure"],e:"The algorithm sorts the posts."},
+  {w:"spread",p:"v",m:"lan toả, lan truyền",s:["circulate", "disperse"],e:"Rumours spread fast online."},
+  {w:"maximize",p:"v",m:"tối đa hoá",s:["increase", "boost"],e:"Companies try to maximize profit."},
+  {w:"engagement",p:"n",m:"sự tham gia",s:["involvement", "participation"],e:"User engagement is rising."},
+  {w:"differentiate",p:"v",m:"phân biệt",s:["distinguish", "tell apart"],e:"It is hard to differentiate the two colours."},
+  {w:"impact",p:"n",m:"tác động",s:["influence", "effect"],e:"Media has a big impact on youth."},
+  {w:"consequence",p:"n",m:"hậu quả",s:["result", "outcome"],e:"Every action has a consequence."},
+  {w:"decline",p:"n",m:"sự suy giảm",s:["drop", "fall"],e:"There was a decline in sales."},
+  {w:"platform",p:"n",m:"nền tảng",s:["network", "site"],e:"The platform has millions of users."},
+  {w:"effort",p:"n",m:"nỗ lực",s:["attempt", "endeavour"],e:"Her effort paid off."},
+  {w:"eliminate",p:"v",m:"xoá bỏ hoàn toàn",s:["remove", "eradicate"],e:"We must eliminate waste."},
+  {w:"exposure",p:"n",m:"sự tiếp xúc",s:["contact", "disclosure"],e:"Exposure to sunlight is healthy."},
+  {w:"perception",p:"n",m:"quan niệm, nhận thức",s:["view", "impression"],e:"Public perception is changing."},
+  {w:"concept",p:"n",m:"khái niệm",s:["idea", "notion"],e:"It is a hard concept to explain."},
+  {w:"transition",p:"n",m:"sự dịch chuyển, chuyển đổi",s:["shift", "change"],e:"The transition was smooth."},
+  {w:"accelerate",p:"v",m:"đẩy nhanh",s:["speed up", "hasten"],e:"They want to accelerate growth."},
+  {w:"safeguard",p:"v",m:"bảo vệ",s:["protect", "defend"],e:"Laws safeguard our rights."},
+  {w:"emission",p:"n",m:"khí thải",s:["discharge", "release"],e:"Cars cause harmful emission levels."},
+  {w:"sector",p:"n",m:"ngành, lĩnh vực",s:["field", "industry"],e:"He works in the energy sector."},
+  {w:"strategy",p:"n",m:"chiến lược",s:["plan", "tactic"],e:"We need a clear strategy."},
+  {w:"volatility",p:"n",m:"sự biến động thất thường",s:["instability", "fluctuation"],e:"Market volatility worried investors."},
+  {w:"imperative",p:"n",m:"yêu cầu cấp bách, mệnh lệnh",s:["necessity", "requirement"],e:"Saving water is an imperative."},
+  {w:"region",p:"n",m:"khu vực, vùng miền",s:["area", "zone"],e:"This region is very dry."},
+  {w:"fluctuation",p:"n",m:"sự dao động",s:["variation", "change"],e:"Prices show daily fluctuation."},
+  {w:"urgent",p:"adj",m:"cấp bách",s:["pressing", "critical"],e:"It is an urgent matter."},
+  {w:"autonomy",p:"n",m:"sự tự chủ, tự trị",s:["independence", "self-rule"],e:"Regions want more autonomy."},
+  {w:"inevitable",p:"adj",m:"tất yếu, không thể tránh khỏi",s:["unavoidable", "inescapable"],e:"Delay was inevitable."},
+  {w:"resilience",p:"n",m:"sự kiên cường, bền bỉ",s:["toughness", "strength"],e:"She showed great resilience."},
+  {w:"reliance",p:"n",m:"sự phụ thuộc",s:["dependence", "dependency"],e:"Reliance on oil is risky."},
+  {w:"temporary",p:"adj",m:"tạm thời",s:["short-term", "brief"],e:"This is a temporary job."},
+  {w:"optional",p:"adj",m:"tuỳ chọn, không bắt buộc",s:["voluntary", "elective"],e:"The class is optional."},
+  {w:"compulsory",p:"adj",m:"bắt buộc",s:["mandatory", "obligatory"],e:"Uniform is compulsory here."},
+  {w:"assistance",p:"n",m:"sự hỗ trợ, giúp đỡ",s:["help", "aid"],e:"She offered her assistance."},
+  {w:"phase out",p:"phr v",m:"loại bỏ dần",s:["withdraw", "discontinue"],e:"They will phase out old buses."},
+  {w:"simultaneously",p:"adv",m:"đồng thời",s:["at once", "concurrently"],e:"Two events happened simultaneously."},
+  {w:"foster",p:"v",m:"thúc đẩy, nuôi dưỡng",s:["encourage", "nurture"],e:"Good schools foster creativity."},
+  {w:"enhance",p:"v",m:"nâng cao",s:["improve", "boost"],e:"Good lighting can enhance any room."},
+  {w:"commitment",p:"n",m:"cam kết",s:["pledge", "dedication"],e:"Her commitment is clear to all."},
+  {w:"reflect",p:"v",m:"phản ánh",s:["show", "mirror"],e:"Results reflect hard work."},
+  {w:"profound",p:"adj",m:"sâu sắc",s:["deep", "intense"],e:"He had a profound effect on us."},
+  {w:"domestic",p:"adj",m:"nội địa, trong nước",s:["national", "home"],e:"Domestic flights are cheaper."},
+  {w:"initiative",p:"n",m:"sáng kiến",s:["scheme", "plan"],e:"A new initiative began last year."},
+  {w:"measure",p:"n",m:"giải pháp, biện pháp",s:["step", "action"],e:"Safety measures were taken."},
+  {w:"address",p:"v",m:"giải quyết",s:["tackle", "deal with"],e:"We must address the problem."},
+  {w:"shortage",p:"n",m:"sự thiếu hụt",s:["lack", "scarcity"],e:"There is a water shortage."},
+  {w:"experimental",p:"adj",m:"mang tính thí nghiệm",s:["trial", "pilot"],e:"It is an experimental method."},
+  {w:"breakthrough",p:"n",m:"bước đột phá",s:["advance", "discovery"],e:"It was a medical breakthrough."},
+  {w:"drastic",p:"adj",m:"triệt để, nghiêm ngặt",s:["extreme", "radical"],e:"Drastic action is needed."},
+  {w:"immediate",p:"adj",m:"ngay lập tức",s:["instant", "prompt"],e:"Immediate help arrived."},
+  {w:"eligible",p:"adj",m:"đủ điều kiện, tư cách",s:["qualified", "entitled"],e:"She is eligible for the prize."},
+  {w:"contentious",p:"adj",m:"gây tranh cãi",s:["controversial", "disputed"],e:"It was a contentious decision."},
+  {w:"controversial",p:"adj",m:"gây tranh cãi",s:["contentious", "debatable"],e:"A controversial post spread widely."},
+  {w:"suppress",p:"v",m:"kìm nén",s:["restrain", "hold back"],e:"He tried to suppress a laugh."},
+  {w:"evoke",p:"v",m:"khơi dậy",s:["arouse", "summon"],e:"Music can evoke memories."},
+  {w:"stimulate",p:"v",m:"kích thích",s:["encourage", "spark"],e:"Games stimulate the brain."},
+  {w:"assess",p:"v",m:"đánh giá",s:["evaluate", "judge"],e:"Teachers assess students weekly."},
+  {w:"academic",p:"adj",m:"mang tính học thuật",s:["scholarly", "educational"],e:"Academic results matter."},
+  {w:"informative",p:"adj",m:"giàu thông tin",s:["instructive", "useful"],e:"The talk was informative."},
+  {w:"diminish",p:"v",m:"giảm bớt, thu nhỏ",s:["reduce", "lessen"],e:"Noise will diminish soon."},
+  {w:"necessitate",p:"v",m:"đòi hỏi, yêu cầu",s:["require", "demand"],e:"The plan will necessitate more funds."},
+  {w:"instability",p:"n",m:"sự bất ổn định",s:["unrest", "insecurity"],e:"Political instability scares investors."},
+  {w:"conflict",p:"n",m:"mâu thuẫn, xung đột",s:["dispute", "clash"],e:"The conflict lasted years."},
+  {w:"long-term",p:"adj",m:"lâu dài",s:["lasting", "extended"],e:"We need a long-term plan."},
+  {w:"aspiration",p:"n",m:"khát vọng",s:["ambition", "desire"],e:"Her aspiration is to be a doctor."},
+  {w:"establish",p:"v",m:"thành lập",s:["set up", "found"],e:"They plan to establish a school."},
+  {w:"agreement",p:"n",m:"hiệp ước, thoả thuận",s:["deal", "treaty"],e:"They signed an agreement."}
+]}
+];
 let W=DECKS[0].words;
 
 const MODES=[["learn","Từ vựng"],["mean","Chọn nghĩa"],["syn","Đồng nghĩa"],["fill","Điền từ"]];
